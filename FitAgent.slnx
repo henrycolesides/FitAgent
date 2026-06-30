@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="FitAgent.Api/FitAgent.Api.csproj" />
+  <Project Path="FitAgent.Core/FitAgent.Core.csproj" />
+  <Project Path="FitAgent.Infrastructure/FitAgent.Infrastructure.csproj" />
+</Solution>
